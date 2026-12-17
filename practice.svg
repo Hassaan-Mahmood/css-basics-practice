@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="630" viewBox="0 0 960 630" role="img" aria-labelledby="title desc">
+  <title id="title">CSS shapes illustration</title>
+  <desc id="desc">Bright circles, rounded rectangles, borders, and shadows arranged on a warm background.</desc>
+  <rect width="960" height="630" fill="#fff7e6"/>
+  <circle cx="790" cy="105" r="150" fill="#f97316" opacity="0.18"/>
+  <circle cx="125" cy="540" r="170" fill="#2563eb" opacity="0.14"/>
+  <rect x="105" y="105" width="330" height="230" rx="42" fill="#dbeafe" stroke="#2563eb" stroke-width="12"/>
+  <rect x="520" y="85" width="300" height="300" rx="150" fill="#dcfce7" stroke="#16a34a" stroke-width="12"/>
+  <rect x="190" y="385" width="560" height="145" rx="34" fill="#fae8ff" stroke="#c026d3" stroke-width="10" stroke-dasharray="28 18"/>
+  <circle cx="270" cy="220" r="72" fill="#f97316"/>
+  <circle cx="670" cy="235" r="88" fill="#facc15"/>
+  <path d="M145 455 C300 385 430 535 585 450 C665 405 720 430 790 470" fill="none" stroke="#7c2d12" stroke-width="16" stroke-linecap="round"/>
+  <text x="480" y="590" text-anchor="middle" font-family="Arial, sans-serif" font-size="42" font-weight="800" fill="#2d2438">Colour · Border · Shadow</text>
+</svg>
